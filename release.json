@@ -30,9 +30,8 @@
   ],
   "game": {
     "@patchwork": {
-      "type": "probability"
+      "type": "probability0"
     },
-    "formatVersion": 0,
     "children": [
       {
         "children": [
@@ -53,7 +52,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -72,7 +71,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -91,7 +90,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -110,7 +109,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -129,7 +128,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -148,7 +147,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -167,7 +166,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -186,7 +185,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -205,7 +204,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -224,7 +223,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -243,7 +242,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -262,7 +261,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/black-token.gltf"
+            "src": "./pieces/black-token.gltf"
           },
           {
             "children": [],
@@ -281,7 +280,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -300,7 +299,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -319,7 +318,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -338,7 +337,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -357,7 +356,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -376,7 +375,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -395,7 +394,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -414,7 +413,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -433,7 +432,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -452,7 +451,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -471,7 +470,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           },
           {
             "children": [],
@@ -490,7 +489,7 @@
               0.01,
               0.039
             ],
-            "src": "pieces/white-token.gltf"
+            "src": "./pieces/white-token.gltf"
           }
         ],
         "fixed": true,
@@ -509,14 +508,10 @@
           0.02400013659379624,
           0.4350003165923687
         ],
-        "src": "pieces/checkerboard.glb"
+        "src": "./pieces/checkerboard.glb"
       }
     ],
-    "title": "Checkers",
-    "surfaceSize": [
-      0.5,
-      0.5
-    ]
+    "title": "Checkers"
   },
-  "version": 1
+  "version": 2
 }

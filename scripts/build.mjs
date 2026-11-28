@@ -6,8 +6,8 @@ import { fileURLToPath } from 'node:url';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const manifest = JSON.parse(readFileSync('release.json', 'utf8'));
-assert(manifest?.['@patchwork']?.type === 'probability-release' && manifest.version === 1 &&
-  manifest.game?.['@patchwork']?.type === 'probability' && manifest.game.formatVersion === 0 &&
+assert(manifest?.['@patchwork']?.type === 'probability-release' && manifest.version === 2 &&
+  manifest.game?.['@patchwork']?.type === 'probability0' && !('formatVersion' in manifest.game) &&
   !('@probability' in manifest) && !('@probability' in manifest.game), 'Unsupported Play release format');
 for (const file of manifest.files) {
   const data = readFileSync(file.path);
@@ -19,7 +19,5 @@ const files = ['package.json', 'release.json', ...manifest.files.map(file => fil
   ...['README.md', 'LICENSE.md', 'screenshot.png'].filter(existsSync)];
 mkdirSync('dist', { recursive: true });
 rmSync('dist/mod.zip', { force: true }); // Recreate so obsolete members cannot survive.
-execFileSync('zip', ['-q', '-9', 'dist/mod.zip', '-@'], {
-  input: [...new Set(files)].sort().join('\n') + '\n',
-});
+execFileSync('zip', ['-q', '-9', 'dist/mod.zip', ...new Set(files.sort())]);
 console.log('dist/mod.zip');

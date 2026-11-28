@@ -10,7 +10,7 @@ Repeated pieces reuse one model per type and colour. Black and white models shar
 
 To regenerate the token meshes and their sizes in the release, run `node scripts/generate-tokens.mjs`, then `npm run build` to refresh checksums and rebuild the ZIP.
 
-The release uses Play release version 1 (`@patchwork.type: probability-release`)
-and game format version 0 (`@patchwork.type: probability`, `formatVersion: 0`).
+The release uses Play release version 2 (`@patchwork.type: probability-release`)
+and game type `probability0` with package-relative model references.
 Schema definitions remain in Play. The build checks these format markers before
 packaging, then refreshes file sizes and checksums.
