@@ -1,6 +1,6 @@
 {
   "@patchwork": {
-    "type": "probability-release"
+    "type": "probability-package"
   },
   "files": [
     {
@@ -29,9 +29,6 @@
     }
   ],
   "game": {
-    "@patchwork": {
-      "type": "probability0"
-    },
     "children": [
       {
         "children": [
@@ -513,5 +510,5 @@
     ],
     "title": "Checkers"
   },
-  "version": 2
+  "version": 1
 }

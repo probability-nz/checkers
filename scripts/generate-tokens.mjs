@@ -83,7 +83,7 @@ for (const colour of ['black', 'white']) {
   };
   writeFileSync(path, JSON.stringify(model) + '\n');
 }
-const path = root + 'release.json';
+const path = root + 'game.json';
 const release = JSON.parse(readFileSync(path, 'utf8'));
 function resize(node) {
   if (/pieces\/(black|white)-token\.gltf$/.test(node.src ?? '')) node.size = [2 * radius, height, 2 * radius];
