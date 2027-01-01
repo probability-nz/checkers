@@ -26,6 +26,12 @@
       "mediaType": "application/octet-stream",
       "bytes": 50736,
       "sha256": "81cc04ee6b3b78502c3bd9e458b9205d131e5e39b84624cadd37d2a4f38efae2"
+    },
+    {
+      "path": "LICENSE.md",
+      "mediaType": "text/markdown",
+      "bytes": 124,
+      "sha256": "fb845b3b34e72deb97a3f73dcda9348228a2014c67849a948898d9fc3161cb56"
     }
   ],
   "game": {
